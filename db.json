@@ -1,0 +1,63 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Elisheva",
+      "email": "elisheva@gmail.com",
+      "password": "1234",
+      "role": "user"
+    },
+    {
+      "id": "2",
+      "name": "000",
+      "email": "000",
+      "password": "000",
+      "role": "user"
+    },
+    {
+      "id": "3",
+      "name": "Admin",
+      "email": "admin@gmail.com",
+      "password": "admin",
+      "role": "admin"
+    }
+    
+  ],
+  "products": [
+    {
+      "id": "1",
+      "name": "קורס פייתון",
+      "category": "תכנות",
+      "price": 300,
+      "image": "https://via.placeholder.com/150"
+    },
+    {
+      "id": "2",
+      "name": "קורס חשבון",
+      "category": "מתמטיקה",
+      "price": 200,
+      "image": "https://via.placeholder.com/150"
+    },
+    {
+      "id": "3",
+      "name": "קורס אנגלית",
+      "category": "שפות",
+      "price": 250,
+      "image": "https://via.placeholder.com/150"
+    }
+  ],
+  "reviews": [
+    {
+      "id": "1",
+      "productId": 1,
+      "userId": 1,
+      "text": "הקורס ברור"
+    },
+    {
+      "id": "2",
+      "productId": 2,
+      "userId": 1,
+      "text": "התקדמתי מאוד"
+    }
+  ]
+}
